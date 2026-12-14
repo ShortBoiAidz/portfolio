@@ -27,11 +27,11 @@ export function Connections() {
         <div className="personCardParent">
           <PersonCard name="Liam" img={liamImg} status="Immune" />
           <PersonCard name="Hayward" img={haywardImg} status="Priority" />
-          <PersonCard name="Corey" img={coreyImg} status="Priority" />
           <PersonCard name="Tizzy" img={tizzyImg} status="Priority" />
-          <PersonCard name="Jimmy" img={jamesImg} status="Very Close" />
-          <PersonCard name="Indy" img={indyImg} status="Very close" />
-          <PersonCard name="Joel" img={joelImg} status="Close" />
+          <PersonCard name="Joel" img={joelImg} status="Very Close" />
+          <PersonCard name="Corey" img={coreyImg} status="Close" />
+          <PersonCard name="Jimmy" img={jamesImg} status="Close" />
+          <PersonCard name="Indy" img={indyImg} status="Friend" />
           <PersonCard name="Jie" img={jieImg} status="Friend" />
         </div>
       </div>

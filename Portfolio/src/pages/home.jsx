@@ -26,7 +26,6 @@ export function Home() {
             <div className="homeCardParent">
               <TitleCard />
               <InfoCard
-
                 heading={
                           <h2 className="gradient-text">
                             Brief:
@@ -34,7 +33,7 @@ export function Home() {
                         }
                 description={
                               <p className="gradient-text">
-                                Hello! My name is Arlo. I am a front-end web developer and game
+                                Hello! My name is Aiden. I am a front-end web developer and game
                                 developer from Australia with ~2 years experience in JavaScript and
                                 ~1 year of experience with Python. I have a solid understanding of
                                 React JS and I am currently learning TypeScript.

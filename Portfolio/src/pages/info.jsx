@@ -8,6 +8,7 @@ export function Info() {
   return (
     <main>
       <LoadingScreen />
+      <h1>Coming Soon !!</h1>
     </main>
   );
 }
