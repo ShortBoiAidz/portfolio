@@ -1,5 +1,7 @@
 {
   "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "wrangler": "^4.156.1"
   }
 }
