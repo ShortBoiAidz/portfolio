@@ -13,7 +13,7 @@ import haywardImg from "../assets/Hayward.jpg";
 import liamImg from "../assets/liam.png";
 import joelImg from "../assets/joel.jpg";
 import tizzyImg from "../assets/tizzy.jpg";
-import coreyImg from "../assets/coreyGif.webp";
+import coreyImg from "../assets/corey.jpg";
 
 //& ================================================
 export function Connections() {
